@@ -1,6 +1,3 @@
-Bilkul bhai. **Same content ko ek single copy-paste block mein** de raha hoon. Isko direct `README.md` mein paste kar sakte ho.
-
-````markdown
 # Day 24 – AI Resume Screening & Candidate Evaluation Agent
 
 ## Overview
@@ -15,11 +12,8 @@ The current workflow is designed to separate:
 - deterministic scoring and decision logic
 - structured final output
 
----
-
 ## Workflow
 
-```text
 When chat message received
         ↓
 Extract from File
@@ -31,25 +25,19 @@ Resume Analyzer Agent
 Code in JavaScript
         ↓
 Append row in sheet
-````
 
 ### AI JD Analyzer Sub-nodes
 
-```text
 AI JD Analyzer
 ├── JD Auditor (Chat Model)
 └── Structured JD Requirements (Output Parser)
-```
 
 ### Resume Analyzer Agent Sub-nodes
 
-```text
 Resume Analyzer Agent
 ├── Resume Analyzer Chat Model
 └── Structured Resume Analyzer (Output Parser)
-```
 
----
 
 ## 1. Input
 
@@ -149,13 +137,12 @@ The Resume Analyzer creates a `skill_audit` entry for each required and preferre
 
 Each entry contains:
 
-```text
 {
   "skill": "Python",
   "status": "MATCHED",
   "evidence": "Python is explicitly listed in the candidate's technical skills."
 }
-```
+
 
 ### Supported Statuses
 
@@ -364,7 +351,7 @@ Low
 
 Recommendation:
 Strong Hire
-```
+
 
 The exact score depends on the configured JD requirements and evidence returned by the Resume Analyzer.
 
@@ -374,7 +361,6 @@ The exact score depends on the configured JD requirements and evidence returned 
 
 The project intentionally separates AI extraction from deterministic business logic.
 
-```text
 AI
 ↓
 Extract facts + evidence
@@ -384,7 +370,6 @@ JavaScript
 Calculate score + risk + recommendation
 ↓
 Google Sheets
-```
 
 This makes the scoring logic more predictable and easier to modify without asking the AI model to make numerical decisions.
 
@@ -428,6 +413,3 @@ Further polishing, edge-case testing, and future production improvements can be 
 ## Project Goal
 
 Build a practical AI-powered recruitment automation that can reduce manual resume screening effort while keeping the final scoring and decision logic deterministic and transparent.
-
-```
-```
